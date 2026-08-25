@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rat in a Maze</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="toolbar">
+    <h1>Rat in a Maze</h1>
+
+    <div class="controls">
+      <label for="inputRows">Rows
+        <input type="number" id="inputRows" value="8" min="2>
+      </label>
+      <label for="inputCols">Cols
+        <input type="number" id="inputCols" value="8" min="2">
+      </label>
+      <label for="inputBlocks">Blocked
+        <input type="number" id="inputBlocks" value="12" min="0">
+      </label>
+    </div>
+
+    <div class="controls">
+      <button class="btn-generate" id="btnGenerate">Generate</button>
+      <button class="btn-start"    id="btnStart">▶ Start</button>
+      <button class="btn-pause"    id="btnPause" disabled>⏸ Pause</button>
+      <button class="btn-restart"  id="btnRestart">↺ Restart</button>
+    </div>
+  </div>
+
+  <div class="playground">
+    <div id="maze"></div>
+    <div id="message"></div>
+  </div>
+
+<script type="module">
+  import { App } from './js/app.js';
+  document.addEventListener('DOMContentLoaded', () => new App());
+</script>
+
+</body>
+</html>
